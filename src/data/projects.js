@@ -38,12 +38,12 @@ export const BRAND = {
   legalName: "WESTERN HILLS REALTY",
   slug: "western-hills-realty",
   tagline: "Real Estate Consultant — Sale, Purchase | Rental of Flat, Shop & Offices",
-  contactPersons: [{ phone: "9822260050" }],
-  phone: "9822260050",
-  altPhone: "9822260050",
-  phones: ["9822260050"],
+  contactPersons: [{ phone: "7768868443" }],
+  phone: "7768868443",
+  altPhone: "7768868443",
+  phones: ["7768868443"],
   email: "info@westernhillsrealty.in",
-  address: "#5, D.N. Valley Complex, Valvan, Lonavala - 410 403",
+  address: "Lonavala Maharashtra 410401",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=%235%2C+D.N.+Valley+Complex%2C+Valvan%2C+Lonavala+-+410+403",
 };
 
